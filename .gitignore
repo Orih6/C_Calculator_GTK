@@ -1,0 +1,34 @@
+# VSCode settings
+.vscode/
+
+# Build files
+*.o
+*.obj
+*.so
+*.a
+*.out
+*.exe
+*.gch
+
+# Compilatore e linker
+Makefile~
+*.d
+
+# GTK / C project specific
+*.bin
+*.dep
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# MacOS specific
+.DS_Store
+
+# Linux trash / cache
+*~
